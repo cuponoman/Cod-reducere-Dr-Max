@@ -33,4 +33,4 @@ Poti filtra sau remampa rezultatele cu orice functie nativa de array.
 
 Mentinut de comunitatea din jurul Cuponoman.ro, unde apar si noile oferte.
 
-Mai multe oferte gasesti la [https://cuponoman.ro/magazin/dr-max](https://cuponoman.ro/magazin/dr-max)...
+Cuvinte cheie: cod reducere, voucher, cupon, [cod promotional Dr Max](https://cuponoman.ro/magazin/dr-max) - toate disponibile pe [Cuponoman.ro](https://cuponoman.ro)
